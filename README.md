@@ -1,2 +1,9 @@
-# Pr1
-assignment for university
+# ProTools Manager
+Навчальний репозиторій для лабораторної роботи №4: робота з Git засобами вебінтерфейсу GitHub.
+
+ProTools Manager - вебсистема оренди будівельного інструменту.
+
+Структура репозиторію:
+- index.html - сторінка проєкту з описом і посиланнями на попередні роботи
+- uml/UML_ProTools_Manager.drawio - UML-діаграми проєкту
+- README.md - опис репозиторію, відредагований у github.dev
